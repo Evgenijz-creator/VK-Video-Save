@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Сохранить видео из ВК",
+  "description": "Находит доступные варианты видео в открытой вкладке ВК и сохраняет выбранный файл на компьютер.",
+  "version": "1.1.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "downloads", "storage"],
+  "host_permissions": [
+    "https://*.vk.com/*", "https://*.vk.ru/*", "https://*.vkvideo.ru/*",
+    "https://*.vkvideo.com/*", "https://*.vkuservideo.net/*", "https://*.vkuser.net/*",
+    "https://*.userapi.com/*", "https://*.vk-cdn.net/*", "https://*.cdn-vk.net/*",
+    "https://*.vkuserlive.net/*", "https://*.vk-cdn.com/*", "https://*.mycdn.me/*",
+    "https://*.vkvideo.net/*", "https://*.vkusercdn.ru/*", "https://*.okcdn.ru/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Сохранить видео из ВК"
+  },
+  "icons": {"16":"icon16.png","32":"icon32.png","48":"icon48.png","128":"icon128.png"}
+}

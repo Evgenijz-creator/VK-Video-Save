@@ -1,0 +1,11 @@
+*.zip
+*.crx
+*.pem
+*.log
+.env
+.env.*
+__pycache__/
+.venv/
+.vscode/
+Thumbs.db
+.DS_Store

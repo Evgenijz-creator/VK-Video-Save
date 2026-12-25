@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><title>Видео из ВК</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="popup.js"></script>
+</head><body>
+<header><img src="icon48.png" width="32" height="32" alt="">Видео из ВК
+<button class="refresh" id="refresh" title="Проверить ещё раз" aria-label="Проверить ещё раз"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6v6h-6M20 12a8 8 0 1 0-2 5"/></svg></button></header>
+<main>
+<h1 id="title">Ищу видео…</h1>
+<section id="panel" hidden>
+<label for="source">Качество и формат</label>
+<select id="source"></select>
+<button id="go">Скачать</button>
+</section>
+<p id="status" role="status"></p>
+</main></body></html>
